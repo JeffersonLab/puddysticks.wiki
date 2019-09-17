@@ -1,6 +1,6 @@
 ## 0.2.x (pre-release)
 **Goal**: "Almost not terrible"
-- [ ] Add epics2web data source
+- [X] Add epics2web data source
 - [ ] Fix remove component action so it results in tree selection change
 - [ ] Add theming support and fix default component styles
 - [ ] Add browse for remote files
