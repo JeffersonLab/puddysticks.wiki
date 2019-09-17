@@ -1,10 +1,10 @@
 ## 0.2.x (pre-release)
 **Goal**: "Almost not terrible"
 - [X] Add epics2web data source
+- [X] Create application logo/icon
 - [ ] Fix remove component action so it results in tree selection change
 - [ ] Add theming support and fix default component styles
 - [ ] Add browse for remote files
-- [ ] Create application logo/icon
 - [ ] Fix templates to be useful
 - [ ] Fix random number generator data provider frequency property change so it takes effect immediately (must save and re-load now)
 - [ ] Add property datatypes to component registry so that form controls can be customized (example: checkbox for booleans)
