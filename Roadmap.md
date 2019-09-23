@@ -2,16 +2,16 @@
 **Goal**: "Almost not terrible"
 - [X] Add epics2web data source
 - [X] Create application logo/icon
+- [X] Add theming support and fix default component styles
+- [X] Polish builder interface (not perfect, but not awful either)
 - [ ] Fix remove component action so it results in tree selection change
-- [ ] Add theming support and fix default component styles
-- [ ] Add browse for remote files
-- [ ] Fix templates to be useful
 - [ ] Fix random number generator data provider frequency property change so it takes effect immediately (must save and re-load now)
 - [ ] Add property datatypes to component registry so that form controls can be customized (example: checkbox for booleans)
-- [ ] Polish builder interface
 - [ ] Fix display should default to not having edit drawer open (but perhaps configurable to open upon load for blank and templates)
-- [ ] Add save remote files (pre-requisite is login, also not implemented)
-- [ ] Add recent files tracking (Local Storage?)
+- [ ] <strike>Add browse for remote files</strike>
+- [ ] <strike>Fix templates to be useful</strike>
+- [ ] <strike>Add save remote files (pre-requisite is login, also not implemented)</strike>
+- [ ] <strike>Add recent files tracking (Local Storage?)</strike>
 
 ## 0.1.x (pre-release)
 **Goal**: "Initial proof-of-concept"
