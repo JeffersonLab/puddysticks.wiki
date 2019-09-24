@@ -9,7 +9,7 @@
 1. Update the widgets.js file to reference your new widget and to specify data providers and default properties and icon
 
 ## Add a new Data Source
-1. Create a new Svelte component and place it in the _datasources_ directory.
+1. Create a new Svelte component and place it in the _datasources_ directory.  This new component should follow the [Data Source API](#DataSourceApi).
 1. Create a new data provider Svelte component for each widget that will use your new data source and place them in the _dataproviders_ directory. The naming convention for new data providers is: {data source name}{widget name}.svelte.
 1. Update the _widgets.js_ file to reference any new data providers you have created.
 
@@ -27,4 +27,17 @@ Your Svelte component should therefore contain the following lines:
 ```
 export let config;
 export let data;
+```
+<a id="DataSourceApi"></a>
+## Data Source API
+Data sources should generate events containing data.  This can be done in Svelte with createEventDispatcher.  There might be multiple different types of events, perhaps one for value changes and one for metadata changes.  Widget configuration can optionally contain data provider configuration, which often is passed to data sources.  Your new data source should expect one parameter:
+
+| Parameter  | Description                                                                           |
+|--------|---------------------------------------------------------------------------------------|
+| config | object containing widget configuration as provided by display file or widget defaults | 
+
+Your Svelte component should therefore contain:
+```
+import { createEventDispatcher } from 'svelte';
+export let config;
 ```
