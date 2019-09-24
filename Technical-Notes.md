@@ -13,7 +13,7 @@ The application is bootstrapped with the web standard index.html file and from h
 ## Compile-time (Code) Organization
 Source code located in the _src_ directory is compiled by Svelte into bundle.js and bundle.css using NodeJS / NPM. The module for packaging and managing the build is [rollup.js](https://rollupjs.org/guide/en/).  A development mode provides a server with live reload for a conveniently quick code-then-check cycle.
 
-In order to allow easily creating and combining new widgets and data sources the [mediator pattern](https://en.wikipedia.org/wiki/Mediator_pattern) is used.  This pattern allows us to loosely couple widgets and data sources via a separate "glue" component.  We call these mediator components "data providers".
+In order to allow easily creating and combining new widgets and data sources the [mediator pattern](https://en.wikipedia.org/wiki/Mediator_pattern) is used.  This pattern allows us to loosely couple widgets and data sources via a separate mediator component.  We call these mediator components "data providers".
 
 The source code is organized into a few major subdirectories.   Widgets (components), data sources, data providers, and the display manager core have their own directories.
 
