@@ -23,7 +23,7 @@ The entry point of the application is found in the file main.js.  The code in th
 
 ## Change Propagation
 There are two main types of events in Puddysticks: 
-1. Display model updates
+1. Display model (config) updates
 1. Widget data updates
 
 Display model updates occur as a user performs display builder actions such as add, remove, and re-order widgets.  Editing widget properties also generate update events.  We leverage Svelte reactivity to publish and subscribe to model events.  The display model is implemented as a Svelte store, a special JavaScript object that automatically handles publish and subscribe event handling.   
