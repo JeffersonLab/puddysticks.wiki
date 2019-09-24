@@ -13,6 +13,7 @@
 1. Create a new data provider Svelte component for each widget that will use your new data source and place them in the _dataproviders_ directory. The naming convention for new data providers is: {data source name}{widget name}.svelte.
 1. Update the _widgets.js_ file to reference any new data providers you have created.
 
+<a href="#WidgetApi"/>
 ## Widget API
 The Svelte development model favors composition over inheritance so there is no Svelte component to extend or JavaScript object to otherwise inherit an API from.  However, the implicit convention is that a widget can expect two parameters:
 
