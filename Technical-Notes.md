@@ -26,9 +26,9 @@ There are two main types of events in Puddysticks:
 1. Display model updates
 1. Widget data updates
 
-Display model updates occur as a user performs display builder actions such as add, remove, and re-order widgets.  Editing widget properties also generate update events.  We leverage Svelte reactivity to publish and subscribe to model events.   The display model is stored as a JavaScript object and is instrumented with properties such as unique identifiers and hierarchical parent references.   A separate "instances" object is maintained as a lookup map to flatten the model hierarchy when needed.   When an update event for a particular widget is triggered instead of traversing the model slowly looking for the widget instance in question, we can use the "instances" map to quickly obtain a reference to the widget instance in the model.
+Display model updates occur as a user performs display builder actions such as add, remove, and re-order widgets.  Editing widget properties also generate update events.  We leverage Svelte reactivity to publish and subscribe to model events.  The display model is implemented as a Svelte store, a special JavaScript object that automatically handles publish and subscribe event handling.   The Puddysticks application instruments the model with properties such as unique identifiers and hierarchical parent references.   A separate "instances" object is maintained as a lookup map to flatten the model hierarchy when needed.   When an update event for a particular widget is triggered instead of traversing the model slowly looking for the widget instance in question, we can use the "instances" map to quickly obtain a reference to the widget instance in the model.
 
-
+Widget data update are handled separately from the display model because update frequencies may differ and it would be inefficient for various pieces of the builder interface to be notified of every data update of every widget.   
 
 ## Future Work
 The next step is to promote Puddysticks to a [Progress Web Application (PWA)](https://en.wikipedia.org/wiki/Progressive_web_applications).  We can do so using [Sapper](https://sapper.svelte.dev/).  This would improve the user experience even further by putting more emphasis on caching, offline content, progressive enhancement, and Search Engine Optimization (SEO).
