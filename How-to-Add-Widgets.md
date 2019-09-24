@@ -1,3 +1,3 @@
 1. Create a new Svelte component and place it in the _widgets_ directory
-1. Create a new data provider Svelte component for each data source you want your new widget to support and place them in the _dataproviders_ directory.  The naming convention is: _{data source name}{widget name}.svelte_.
+1. Create a new data provider Svelte component for each data source you want your new widget to support and place them in the _dataproviders_ directory.  The naming convention for new data providers is: _{data source name}{widget name}.svelte_.
 1. Update the _widgets.js_ file to reference your new widget and to specify data providers and default properties
