@@ -13,9 +13,9 @@ The application is bootstrapped with the web standard index.html file and from h
 ## Compile-time (Code) Organization
 Source code located in the _src_ directory is compiled by Svelte into bundle.js and bundle.css using NodeJS / NPM. The module for packaging and managing the build is [rollup.js](https://rollupjs.org/guide/en/).  A development mode provides a server with live reload for a conveniently quick code-then-check cycle.
 
+In order to allow easily creating and combining new widgets and data sources the [mediator pattern](https://en.wikipedia.org/wiki/Mediator_pattern) is used.  This pattern allows us to loosely couple widgets and data sources via a separate "glue" component.  We call these mediator components "data providers".
 
-
-The source code is organized into a few major subdirectories.   Components (widgets), data sources, data providers, and the display manager core have their own directories.
+The source code is organized into a few major subdirectories.   Widgets (components), data sources, data providers, and the display manager core have their own directories.
 
 ## Future Work
 The next step is to promote Puddysticks to a [Progress Web Application (PWA)](https://en.wikipedia.org/wiki/Progressive_web_applications).  We can do so using [Sapper](https://sapper.svelte.dev/).  This would improve the user experience even further by putting more emphasis on caching, offline content, progressive enhancement, and Search Engine Optimization (SEO).
