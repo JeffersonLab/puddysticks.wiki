@@ -32,5 +32,5 @@ The Puddysticks application instruments each widget in the model with extra prop
 
 Widget data update are handled separately from the display model because update frequencies may differ and it would be inefficient for various pieces of the builder interface to be notified of every data update of every widget.  Every widget with a data source has a data provider component that wraps it.  The data provider component listens for data updates from the data source and then communicates the updates to the widget.   
 
-## Future Work
-The next step is to promote Puddysticks to a [Progress Web Application (PWA)](https://en.wikipedia.org/wiki/Progressive_web_applications).  We can do so using [Sapper](https://sapper.svelte.dev/).  This would improve the user experience even further by putting more emphasis on caching, offline content, progressive enhancement, and Search Engine Optimization (SEO).
+## Future Work 
+A possible next step is to promote Puddysticks to a [Progress Web Application (PWA)](https://en.wikipedia.org/wiki/Progressive_web_applications).  We can do so using [Sapper](https://sapper.svelte.dev/).  This would improve the user experience even further by putting more emphasis on caching, offline content, progressive enhancement, and Search Engine Optimization (SEO).
