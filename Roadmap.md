@@ -8,6 +8,7 @@
 - [ ] Fix random number generator data provider frequency property change so it takes effect immediately (must save and re-load now)
 - [ ] Add property datatypes to component registry so that form controls can be customized (example: checkbox for booleans)
 - [ ] Fix display should default to not having edit drawer open (but perhaps configurable to open upon load for blank and templates)
+- [ ] Random Number Generator should allow "channels" so that random numbers can be synced across multiple components
 - [ ] <strike>Add browse for remote files</strike>
 - [ ] <strike>Fix templates to be useful</strike>
 - [ ] <strike>Add save remote files (pre-requisite is login, also not implemented)</strike>
