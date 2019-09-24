@@ -31,6 +31,7 @@ export let data;
 
 ## Reserved Widget Property names
 The config object passed to widget constructors can contain anything, but a few property names are reserved:
+
 | Parameter    | Description                   |
 |--------------|-------------------------------|
 | name         | used internally: matches the name of the widget (widget type) |
@@ -42,9 +43,9 @@ The config object passed to widget constructors can contain anything, but a few 
 ## Data Source API
 Data sources should generate events containing data.  This can be done in Svelte with createEventDispatcher.  There might be multiple different types of events, perhaps one for value changes and one for metadata changes.  Widget configuration can optionally contain data provider configuration, which often is passed to data sources.  Your new data source should expect one parameter:
 
-| Parameter  | Description                                                                           |
-|--------|---------------------------------------------------------------------------------------|
-| config | object containing widget configuration as provided by display file or widget defaults | 
+| Parameter | Description |
+|-----------|---------------------------------------------------------------------------------------|
+| config    | object containing widget configuration as provided by display file or widget defaults | 
 
 Your Svelte component should therefore contain:
 ```
