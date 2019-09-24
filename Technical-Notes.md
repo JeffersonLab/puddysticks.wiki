@@ -17,5 +17,7 @@ In order to allow easily creating and combining new widgets and data sources the
 
 The source code is organized into a few major subdirectories.   Widgets (components), data sources, data providers, and the display manager core have their own directories.
 
+The entry point of the application is found in the file main.js.  The code in this file references App.svelte next, which declares the core application structure: a Drawer widget (a toggle-able sidebar and main content pane).
+
 ## Future Work
 The next step is to promote Puddysticks to a [Progress Web Application (PWA)](https://en.wikipedia.org/wiki/Progressive_web_applications).  We can do so using [Sapper](https://sapper.svelte.dev/).  This would improve the user experience even further by putting more emphasis on caching, offline content, progressive enhancement, and Search Engine Optimization (SEO).
