@@ -15,7 +15,9 @@ Source code located in the _src_ directory is compiled by Svelte into bundle.js 
 
 In order to allow easily creating and combining new widgets and data sources the [mediator pattern](https://en.wikipedia.org/wiki/Mediator_pattern) is used.  This pattern allows us to loosely couple widgets and data sources via a separate mediator component.  We call these mediator components "data providers".
 
-The source code is organized into a few major subdirectories.   Widgets (components), data sources, data providers, and the display manager core have their own directories.
+Currently we have a few "internal only" widgets.  These are widgets used by the display builder interface itself, but not exposed in the "widget palette" for users to choose from when building a new user display.  It is possible these widgets will be upgraded to user widgets at some point.  These widgets include a Drawer and Tree.
+
+The source code is organized into a few major subdirectories.   Widgets (components), data sources, data providers, and the display manager core have their own directories.  This allows contributors to easily add widgets and data sources without having to dig into the display manager core code.
 
 The entry point of the application is found in the file main.js.  The code in this file references App.svelte next, which declares the core application structure: a Drawer widget (a toggle-able sidebar and main content pane).
 
