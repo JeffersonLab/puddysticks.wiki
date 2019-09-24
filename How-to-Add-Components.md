@@ -17,7 +17,14 @@
 ## Widget API
 The Svelte development model favors composition over inheritance so there is no Svelte component to extend or JavaScript object to otherwise inherit an API from.  However, the implicit convention is that a widget can expect two parameters:
 
-| Param  | Description                                                                           |
+| Parameter  | Description                                                                           |
 |--------|---------------------------------------------------------------------------------------|
-| config | object containing widget configuration as provided by display file OR widget defaults | 
+| config | object containing widget configuration as provided by display file or widget defaults | 
 | data   | object containing widget data as provided by a data source |
+
+Your Svelte component should therefore contain the following lines:
+
+```
+export let config;
+export let data;
+```
