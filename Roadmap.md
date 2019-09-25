@@ -11,6 +11,8 @@
 - [ ] Random Number Generator should allow "channels" so that random numbers can be synced across multiple components
 - [ ] Copy, Cut, and Paste Actions needed
 - [ ] Can opening a local file update URL (History API) for bookmark-ability / ability to reload?  Need to investigate if reloading page can automatically read local file (security controls might prevent this).
+- [ ] Show outline around widget in main display if selected in sidebar tree?
+- [ ] Ability to dynamically create new widgets by composing them from other widgets?
 - [ ] <strike>Add browse for remote files</strike>
 - [ ] <strike>Fix templates to be useful</strike>
 - [ ] <strike>Add save remote files (pre-requisite is login, also not implemented)</strike>
