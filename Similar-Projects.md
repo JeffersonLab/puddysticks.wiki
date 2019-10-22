@@ -1,6 +1,6 @@
 It is useful to know what else is out there.
 
-Client Side JavaScript Widget Toolkits with graphical display builder:
+Client side JavaScript Widget Toolkits with graphical display builder:
 
 * [Webix](https://webix.com/)
 * [Sencha](https://www.sencha.com/)
